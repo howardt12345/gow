@@ -8,6 +8,7 @@ files:
   /Applications/launchers/dolphin.sh
   /Applications/launchers/xemu.sh
   /Applications/launchers/citron.sh
+  /Applications/launchers/ryujinx.sh
   /Applications/launchers/rpcs3.sh
   /bin/Install_RPCS3_Firmware.sh
   /usr/bin/kitty
@@ -40,6 +41,11 @@ game: Emulators - Citron
 release: 2025-08-01
 file: /Applications/launchers/citron.sh
 description: Citron is a high-performance, homebrew-focused Nintendo Switch emulator.
+
+game: Emulators - Ryujinx
+release: 2025-10-11
+file: /Applications/launchers/ryujinx.sh
+description: Ryujinx is an accurate, cross-platform Nintendo Switch emulator with excellent game compatibility and stability.
 
 game: Emulators - RPCS3
 release: 2023-09-22

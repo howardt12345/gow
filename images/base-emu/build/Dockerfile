@@ -119,6 +119,9 @@ github_download "pkgforge-dev/Dolphin-emu-AppImage" "dolphin-emu.AppImage" "|sel
 echo "**** Downloading Citron Emulator AppImage ****"
 gitlab_download "https://git.citron-emu.org/citron/emu" "citron.AppImage" "x86_64_v3"
 
+echo "**** Downloading Ryujinx Emulator AppImage ****"
+gitlab_download "https://git.ryujinx.app/ryubing/ryujinx" "ryujinx.AppImage" "x86_64"
+
 echo "**** Downloading Xenia Canary ****"
 github_download "xenia-canary/xenia-canary-releases" "xenia_canary_linux.tar.gz" "" ""
 
